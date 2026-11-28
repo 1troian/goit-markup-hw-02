@@ -1,6 +1,3 @@
-.header {
-}
-
 .accent {
   font-family: 'Raleway', sans-serif;
   font-weight: 700;
@@ -42,4 +39,11 @@
   letter-spacing: 0.02em;
   color: #434455;
   font-style: normal;
+}
+
+.main-nav-address a:hover {
+  color: #404bbf;
+}
+.main-nav-address a:focus {
+  color: #404bbf;
 }
